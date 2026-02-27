@@ -1,0 +1,8 @@
+requests
+pyaudio
+openai
+SpeechRecognition
+openai_whisper
+PySimpleGUI
+soundfile
+python-dotenv
